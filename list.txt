@@ -1,0 +1,4 @@
+# My servers
+vless://05a51dc8-12c5-4990-9739-d17e42192fea@65.109.247.153:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=static.49.182.109.65.clients.your-server.de#%D8%B3%D9%84%D8%A7%D9%85%E2%9D%A4%EF%B8%8F%E2%9D%A4%EF%B8%8F
+#telegram proxies
+https://t.me/proxy?server=62.60.184.107&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
