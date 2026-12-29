@@ -1,4 +1,6 @@
 # My servers
+vless://88b5d0e8-3d11-4c84-8e5b-c33e2c8b6ab4@ipfaast4.kingmna.com:443?mode=auto&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2F&security=tls&encryption=none&extra=%7B%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=xxuukx.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#%F0%9F%87%AC%F0%9F%87%A7%E2%80%A2%E1%B4%9C%E1%B4%8B%20%E2%9A%A1
+# My subs
 https://sub.linkesubs.com/sub/ODg4NjhfVGNpeW8sMTc5ODU4MTQ2MA_DwukasVkp
 #telegram proxies 
 https://t.me/proxy?server=62.60.184.107&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
