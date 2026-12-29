@@ -1,6 +1,6 @@
 # My servers
 vless://9f07a425-1a31-4dd7-b4d1-4e071c6681f0@104.27.32.71:443?path=%2Fws-07f2ece3&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=pvc.rashano.ir&fp=chrome&type=ws&allowInsecure=0&sni=pvc.rashano.ir#%D8%A7%D9%86%DA%AF%D9%84%D8%B3%D8%AA%D8%A7%D9%86%20-%20%D9%84%D9%86%D8%AF%D9%86%20%F0%9F%87%AC%F0%9F%87%A7%20%7C%20104.27.32.71
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpIWENyT2tCR0RXUVdBa3RyMU1SZkJmYUV6RXZybVhZQw@teachenglishdarsif.sanjeshvipspeed.ir:5573#%F0%9F%87%BA%F0%9F%87%B8%20Usa%20%E2%80%A2%20SS%20Tunnel%20%F0%9F%95%B6%EF%B8%8F
+vless://08e3f594-5c32-4b40-bef2-a6badd67779e@172.66.137.208:443?path=%2Fws-d93c4c28&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=us.nourinshop.ir&fp=chrome&type=ws&allowInsecure=0&sni=us.nourinshop.ir#%20%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%20-%20%D8%B4%DB%8C%DA%A9%D8%A7%DA%AF%D9%88%20%F0%9F%87%BA%F0%9F%87%B8
 #telegram proxies
 https://t.me/proxy?server=62.60.184.107&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.159&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
