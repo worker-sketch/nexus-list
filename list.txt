@@ -1,4 +1,3 @@
-# My servers
 
 #telegram proxies
 https://t.me/proxy?server=62.60.184.107&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
