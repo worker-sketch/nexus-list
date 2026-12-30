@@ -1,5 +1,5 @@
 # My servers
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.171.186.40:443#%D8%AA%D8%B1%D9%86%D9%85%20%D9%85%D9%88%D8%B4%D9%87%20
+vless://e47fb2b8-f094-4537-ac86-5cfba0822379@xray2-direct-mci1-fs-ce.freesocks.work:443?security=reality&encryption=none&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=dl.google.com#%D9%85%D9%88%D8%B4%20%D9%85%D9%88%D8%B4%DA%A9%20%D8%AC%D8%AF%DB%8C%D8%AF
 #telegram proxies 
 https://t.me/proxy?server=62.60.184.107&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.159&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
