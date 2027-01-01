@@ -1,5 +1,5 @@
 # My servers
-vless://6f393797-7ac6-40da-9085-4aca7916beb7@irt.nourinshop.ir:24434?security=reality&encryption=none&pbk=ACet5UCJvB9O4jCcv_T0mcDtfuQ8kmTQJ0igfNEIW1E&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=b1709507#%D8%A7%D9%86%DA%AF%D9%84%D8%B3%D8%AA%D8%A7%D9%86%20-%20%D9%84%D9%86%D8%AF%D9%86%20%F0%9F%87%AC%F0%9F%87%A7%20%7C%20%D8%AA%D9%88%D9%86%D9%84%20%D8%AF%D8%B1%20%D8%B5%D9%88%D8%B1%D8%AA%20%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D9%84%20%D8%B9%D9%85%D9%88%D9%85%D8%A7%20%D9%87%D9%85%D8%B1%D8%A7%D9%87%20%D8%A7%D9%88%D9%84%20%2B%20%D8%B6%D8%B1%DB%8C%D8%A8%201.5
+vless://4abc0bd1-3eac-4715-b248-c77418a0c8a1@ger2v6.zedmodeonfu.cyou:25565?security=none&encryption=mlkem768x25519plus.native.0rtt.lA3J-CWoPYtr3vNWkEPrQP5B22Wrsyu_Bb_qzRKAMnI&headerType=none&type=tcp#%D8%B3%D8%B1%D9%88%D8%B1%20%D9%86%D8%AA%20%D9%85%D9%84%DB%8C%20%D9%BE%D8%B1%D8%B3%D8%B1%D8%B9%D8%AA
 #telegram proxies 
 https://t.me/proxy?server=62.60.184.107&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.159&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
