@@ -1,5 +1,5 @@
 # My servers
-ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206WE8xUjBQakx2YzBTbjFJS3AzSGwzQT09OktRZmtpcjdqeE5kTnczMVBveHorUmc9PQ@de.trackless.sbs:19455#%D9%85%D9%88%D8%B4%DA%A9%DB%8C%20%DA%A9%D9%85%20%D8%AD%D8%AC%D9%85%20
+vless://c1ff5535-c417-4f8d-8baa-838a8a0d2e0e@qhtolptr.floxto.ir:1188?security=reality&encryption=none&pbk=1zjO77z1fIexfoQxk9WEdpQmbfJ-BnrYl9aDjlBKu0o&host=www.yahoo.com&headerType=none&fp=edge&spx=%2Fexample&type=tcp&sni=play.google.com&sid=1246b90ba2f257d3#%D9%BE%D8%B1%D8%B3%D8%B1%D8%B9%D8%AA%20%D9%86%D8%AA%20%D9%85%D9%84%DB%8C
 #telegram proxies 
 https://t.me/proxy?server=62.60.184.50&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.196.185&port=8443&secret=104462821249bd7ac519130220c25d09
