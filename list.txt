@@ -1,5 +1,6 @@
 # My servers
 vless://4abc0bd1-3eac-4715-b248-c77418a0c8a1@ger2v6.zedmodeonfu.cyou:25565?security=none&encryption=mlkem768x25519plus.native.0rtt.lA3J-CWoPYtr3vNWkEPrQP5B22Wrsyu_Bb_qzRKAMnI&headerType=none&type=tcp#%D8%B3%D8%B1%D9%88%D8%B1%20%D9%86%D8%AA%20%D9%85%D9%84%DB%8C%20%D9%BE%D8%B1%D8%B3%D8%B1%D8%B9%D8%AA
+vless://4abc0bd1-3eac-4715-b248-c77418a0c8a1@ger2v6.zedmodeonfu.cyou:25565?security=none&encryption=mlkem768x25519plus.native.0rtt.lA3J-CWoPYtr3vNWkEPrQP5B22Wrsyu_Bb_qzRKAMnI&headerType=none&type=tcp#%D8%B3%D8%B1%D9%88%D8%B1%20%D9%86%D8%AA%20%D9%85%D9%84%DB%8C%20%D9%BE%D8%B1%D8%B3%D8%B1%D8%B9%D8%AA
 #telegram proxies 
 https://t.me/proxy?server=62.60.184.107&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.159&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
