@@ -1,5 +1,5 @@
-# My servers 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.134:19999#%D9%85%D8%AE%D8%B5%D9%88%D8%B5%20%D9%86%D8%AA%20%D9%85%D9%84%DB%8C%20
+# My servers
+ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206WE8xUjBQakx2YzBTbjFJS3AzSGwzQT09OktRZmtpcjdqeE5kTnczMVBveHorUmc9PQ@de.trackless.sbs:19455#%D9%85%D9%88%D8%B4%DA%A9%DB%8C%20%DA%A9%D9%85%20%D8%AD%D8%AC%D9%85%20
 #telegram proxies 
 https://t.me/proxy?server=62.60.184.50&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.196.185&port=8443&secret=104462821249bd7ac519130220c25d09
